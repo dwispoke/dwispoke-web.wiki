@@ -1,3 +1,8 @@
 
-- 댓글 생성
+- 모든 댓글 가져오기 API => GET / 
+![image](https://user-images.githubusercontent.com/47172557/168032391-fa389e4c-31a2-4249-aad3-2a36e6465dc3.png)
+
+
+- 댓글 생성 API => POST /
 ![image](https://user-images.githubusercontent.com/47172557/168032024-344c4808-cfb5-4d8e-b3b7-6c72a33e3724.png)
+
