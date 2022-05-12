@@ -6,3 +6,7 @@
 - 댓글 생성 API => POST /
 ![image](https://user-images.githubusercontent.com/47172557/168032024-344c4808-cfb5-4d8e-b3b7-6c72a33e3724.png)
 
+- 좋아요 증가 API => PUT /like
+![image](https://user-images.githubusercontent.com/47172557/168034786-5fde2b26-0d97-4064-8695-c4a29037bc2a.png)
+
+
