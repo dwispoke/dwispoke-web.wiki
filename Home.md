@@ -1,4 +1,8 @@
 
+![image](https://user-images.githubusercontent.com/47172557/168036202-40ba781b-1e25-4ce3-bf79-af43f046b648.png)
+
+
+
 - 모든 댓글 가져오기 API => GET / 
 ![image](https://user-images.githubusercontent.com/47172557/168032391-fa389e4c-31a2-4249-aad3-2a36e6465dc3.png)
 
